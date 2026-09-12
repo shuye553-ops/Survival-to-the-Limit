@@ -47,3 +47,7 @@ git config --local merge.unityyamlmerge.driver '"H:/Unity/Unity Hub/6000.3.24f1/
 - Git worktree is optional advanced tooling for future single-machine parallel work, not the default workflow.
 
 See `AGENTS.md` for the shared Codex/ZCode rules.
+
+## Machine setup notes
+
+- ZCode machine (2026-09-12): Unity `6000.3.24f1` installed at `F:/ai/Unity/Editor/6000.6.0f1/6000.3.24f1/Editor`; UnityYAMLMerge driver configured with this local path. Connectivity test branch: `chore/zcode-collaboration-test`.
