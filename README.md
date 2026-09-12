@@ -1,12 +1,12 @@
 # Survival to the Limit / 极尽求生
 
-Unity 6.6 (`6000.6.0f1`) 3D URP 双人协作游戏项目。
+Unity 6.3 (`6000.3.24f1`) 3D URP 双人协作游戏项目。
 
 ## Open the project
 
 Open the repository root with:
 
-`H:\Unity\Unity Hub\6000.6.0f1\Editor\Unity.exe`
+`H:\Unity\Unity Hub\6000.3.24f1\Editor\Unity.exe`
 
 Project root:
 
@@ -34,7 +34,7 @@ On a new machine, run from the repository root:
 ```powershell
 git lfs install --local
 git config --local merge.unityyamlmerge.name "Unity SmartMerge"
-git config --local merge.unityyamlmerge.driver '"H:/Unity/Unity Hub/6000.6.0f1/Editor/Data/Tools/UnityYAMLMerge.exe" merge -p %O %B %A %A'
+git config --local merge.unityyamlmerge.driver '"H:/Unity/Unity Hub/6000.3.24f1/Editor/Data/Tools/UnityYAMLMerge.exe" merge -p %O %B %A %A'
 ```
 
 ## Two-person AI workflow
