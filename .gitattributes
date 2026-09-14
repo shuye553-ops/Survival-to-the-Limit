@@ -4,6 +4,10 @@
 *.unity text eol=lf merge=unityyamlmerge
 *.prefab text eol=lf merge=unityyamlmerge
 *.asset text eol=lf merge=unityyamlmerge
+
+# TerrainData .asset files are binary, override *.asset rule above
+**/TerrainData*.asset binary -text merge=binary
+Assets/New*Terrain*.asset binary -text merge=binary
 *.mat text eol=lf merge=unityyamlmerge
 *.anim text eol=lf merge=unityyamlmerge
 *.controller text eol=lf merge=unityyamlmerge
